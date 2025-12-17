@@ -1,0 +1,6 @@
+# URLs extracted from sitemap
+# Source: https://customercentric.com.pl/sitemap_index.xml
+# Total: 1
+
+
+https://customercentric.com.pl/metodyka-ccs/rynek-dla-ccs/
